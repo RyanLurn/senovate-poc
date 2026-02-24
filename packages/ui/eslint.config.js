@@ -1,3 +1,3 @@
-import { reactConfig } from "@senovate/eslint-config/react";
+import { frontendConfig } from "@senovate/eslint-config/frontend";
 
-export default reactConfig;
+export default frontendConfig;
