@@ -1,3 +1,3 @@
-import { baseConfig } from "./src/base.js";
+import { backendConfig } from "./src/backend.js";
 
-export default baseConfig;
+export default backendConfig;

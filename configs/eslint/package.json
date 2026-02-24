@@ -9,8 +9,9 @@
     "check": "bun run check-types && bun run lint"
   },
   "exports": {
-    "./base": "./src/base.js",
-    "./react": "./src/react.js"
+    "./backend": "./src/backend.js",
+    "./frontend": "./src/frontend.js",
+    "./fullstack": "./src/fullstack.js"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

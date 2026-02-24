@@ -1,11 +1,12 @@
 import reactHooks from "eslint-plugin-react-hooks";
+import prettier from "eslint-config-prettier/flat";
 import { defineConfig } from "eslint/config";
 import jsxA11y from "eslint-plugin-jsx-a11y";
 import globals from "globals";
 
-import { baseConfig } from "./base.js";
+import { baseConfig } from "./utils/base.js";
 
-export const reactConfig = defineConfig([
+export const frontendConfig = defineConfig([
   baseConfig,
   {
     languageOptions: {
@@ -21,4 +22,5 @@ export const reactConfig = defineConfig([
   },
   reactHooks.configs.flat.recommended,
   jsxA11y.flatConfigs.recommended,
+  prettier,
 ]);
