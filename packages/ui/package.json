@@ -1,0 +1,26 @@
+{
+  "name": "@senovate/ui",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "check-types": "bunx tsc --noEmit",
+    "lint": "bunx eslint --cache",
+    "lint:fix": "bunx eslint --cache --fix",
+    "check": "bun run check-types && bun run lint"
+  },
+  "peerDependencies": {
+    "react": "catalog:ui",
+    "react-dom": "catalog:ui"
+  },
+  "devDependencies": {
+    "@senovate/eslint-config": "workspace:*",
+    "@senovate/typescript-config": "workspace:*",
+    "@tailwindcss/vite": "catalog:ui",
+    "@types/react": "catalog:types",
+    "@types/react-dom": "catalog:types",
+    "eslint": "^10.0.2",
+    "tailwindcss": "catalog:ui",
+    "typescript": "catalog:",
+    "vite": "catalog:"
+  }
+}
