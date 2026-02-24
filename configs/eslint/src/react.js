@@ -7,7 +7,6 @@ import { baseConfig } from "./base.js";
 
 export const reactConfig = defineConfig([
   baseConfig,
-
   {
     languageOptions: {
       globals: {
