@@ -20,7 +20,7 @@ export const baseConfig = defineConfig([
   {
     languageOptions: {
       globals: {
-        ...globals.browser,
+        ...globals.bunBuiltin,
         ...globals.node,
       },
       parserOptions: {
