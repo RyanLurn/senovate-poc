@@ -9,13 +9,15 @@ export const reactConfig = defineConfig([
   baseConfig,
   {
     languageOptions: {
+      parserOptions: {
+        projectService: {
+          allowDefaultProject: ["eslint.config.js"],
+        },
+      },
       globals: {
         ...globals.bunBuiltin,
         ...globals.browser,
         ...globals.node,
-      },
-      parserOptions: {
-        projectService: true,
       },
     },
   },

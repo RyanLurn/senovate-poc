@@ -19,12 +19,14 @@ export const baseConfig = defineConfig([
   },
   {
     languageOptions: {
+      parserOptions: {
+        projectService: {
+          allowDefaultProject: ["eslint.config.js"],
+        },
+      },
       globals: {
         ...globals.bunBuiltin,
         ...globals.node,
-      },
-      parserOptions: {
-        projectService: true,
       },
     },
   },
